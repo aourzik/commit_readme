@@ -29,7 +29,7 @@ Making frequent and well written commits is essential because it improves readab
 To keep a clean history, developers use specific conventions. The most popular one is the Conventional Commits Standard.
 
 -- Basic format
-"<type>(<scope>): <short message>"
+<type>(<scope>): <short message>
 
 [Optional detailed description]
 [Optional footer, references to issues or breaking changes]
